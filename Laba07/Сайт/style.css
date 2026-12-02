@@ -1,0 +1,167 @@
+body {
+    font-family: "Georgia", "Times New Roman", serif;
+    background-color: #2b2b2b;
+    background-image:
+        repeating-linear-gradient(transparent 0px, transparent 29px, #3a3a3a 29px, #3a3a3a 30px),
+        repeating-linear-gradient(90deg, transparent 0px, transparent 29px, #3a3a3a 29px, #3a3a3a 30px);
+    color: #e8e4d8;
+}
+
+h1 {
+    font-family: "Palatino Linotype", "Book Antiqua", "Georgia", serif;
+    font-style: italic;
+    letter-spacing: 2px;
+    color: #f0ead6;
+    font-size: 38px;
+    text-align: center;
+    text-shadow: 3px 3px 0 #1a1a1a;
+    border-bottom: 3px double #6b6b6b;
+    padding-bottom: 12px;
+    max-width: 900px;
+    margin: 0 auto 20px auto;
+}
+
+a {
+    display: inline-block;
+    color: #f0ead6;
+    background-color: #4a4a4a;
+    padding: 10px 20px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-family: "Georgia", serif;
+    font-size: 16px;
+    box-shadow: 2px 3px 6px #111111;
+    margin-bottom: 20px;
+}
+
+a:hover {
+    background-color: #5c5c5c;
+    color: #f0ead6;
+}
+
+/* ====== ФОРМА ДОБАВЛЕНИЯ ЗАДАЧИ ====== */
+
+form {
+    text-align: left;
+    max-width: 620px;
+    margin: 0 auto 30px auto;
+    padding: 24px 28px;
+    background-color: #333333;
+    border-radius: 12px;
+    box-shadow: 4px 6px 14px #111111;
+}
+
+form input {
+    color: #f0ead6;
+    background-color: #3a3a3a;
+    border: 2px solid #6b6b6b;
+    border-radius: 6px;
+    padding: 10px 14px;
+    font-family: "Georgia", serif;
+    font-size: 16px;
+    box-shadow: inset 2px 2px 5px #1a1a1a;
+    width: 60%;
+}
+
+form button {
+    color: #f0ead6;
+    background-color: #4a5a3a;
+    border: none;
+    border-radius: 8px;
+    padding: 10px 24px;
+    font-family: "Georgia", serif;
+    font-size: 16px;
+    box-shadow: 2px 3px 6px #111111;
+    margin-left: 12px;
+}
+
+form button:hover {
+    background-color: #5c7048;
+}
+
+/* ====== ТАБЛИЦА ====== */
+
+table {
+    margin: 0 auto;
+    border: none;
+    border-spacing: 12px;
+    background-color: transparent;
+}
+
+/* Заголовки колонок — как закладки с разными корешками */
+th {
+    color: #f0ead6;
+    background-color: #4a4a4a;
+    padding: 14px;
+    text-align: center;
+    font-family: "Palatino Linotype", "Book Antiqua", serif;
+    font-style: italic;
+    font-size: 20px;
+    letter-spacing: 1px;
+    border: none;
+    border-radius: 10px 10px 0 0;
+    box-shadow: 2px 3px 6px #111111;
+    border-bottom: 4px solid #6b6b6b;
+}
+
+th.todo {
+    border-bottom-color: #c9b58a;
+}
+
+th.doing {
+    border-bottom-color: #e6d9a8;
+}
+
+th.done {
+    border-bottom-color: #b8c9a8;
+}
+
+/* Ячейки — все белые листочки заметок */
+td {
+    color: #2b2b2b;
+    background-color: #ffffff;
+    padding: 16px;
+    text-align: left;
+    font-family: "Georgia", serif;
+    font-size: 16px;
+    border: none;
+    border-radius: 0 0 10px 10px;
+    min-width: 220px;
+    box-shadow: 3px 4px 10px #111111;
+}
+
+td:hover {
+    background-color: #f5f5f5;
+    box-shadow: 4px 6px 14px #000000;
+}
+
+td.done {
+    color: #6b6b6b;
+    text-decoration: line-through;
+}
+
+td button {
+    color: #f0ead6;
+    background-color: #8e2a20;
+    border: none;
+    border-radius: 6px;
+    padding: 6px 12px;
+    font-family: "Georgia", serif;
+    box-shadow: 1px 2px 3px #111111;
+    margin-left: 10px;
+}
+
+td button:hover {
+    background-color: #b0432f;
+}
+
+input[type="checkbox"] {
+    width: 18px;
+    height: 18px;
+    margin-right: 8px;
+    vertical-align: middle;
+}
+
+.todo {
+    color: red;
+}
